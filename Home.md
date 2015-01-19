@@ -1,2 +1,1 @@
-#omh-android-client-lib Android library project.#
-1. Authorization to DSU using Google+ account
+#### [[1. Authentication of the user to DSU using Google account|Authentication to DSU.md]]

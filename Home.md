@@ -1,1 +1,1 @@
-###### 1. Authentication of the user to DSU using Google account
+Welcome to omh-android-client-lib wiki!
